@@ -304,7 +304,7 @@ if __name__ == "__main__":
 
 	dia_inici = datetime(2023, 1, 1, 0, 0, 0)
 	dia_fi = datetime(2023, 12, 31, 23, 59, 59)
-
+#
 	dicc = [
 		{"name":"tipus I", "proporcio":.1, "perc": [20, 50], "mu_t": 21, "s_t": 1, "mu_d": 3, "s_d": 1},
 		{"name":"tipus II", "proporcio":.1, "perc": [20, 50], "mu_t": 11, "s_t": 1, "mu_d": 3, "s_d": 1},
